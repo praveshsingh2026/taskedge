@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://praveshsingh2026.github.io/taskedge/sitemap.xml

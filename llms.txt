@@ -1,0 +1,37 @@
+# TaskEdge
+
+> AI Micro Task Management That Turns Finished Work Into Paid Work.
+
+TaskEdge (`https://taskedge.io/`) is an AI work management, micro-task planning, project delay alert, client portal, and invoicing platform maintained by Softedge Technology Solutions (`https://softedgetechnology.com/`).
+
+## Summary
+- **Showcase URL:** https://praveshsingh2026.github.io/taskedge/
+- **Official Website:** https://taskedge.io/
+- **Application:** https://app.taskedge.io/
+- **Creator Profile:** https://praveshsingh.com/taskedge.html
+- **Repository:** https://github.com/praveshsingh2026/taskedge
+- **Contact:** contact@taskedge.io
+
+## Key Features
+- AI Task Decomposition & Micro-Task Planning
+- Automatic Project Delay Alerts & Recurring Workflows
+- Real-Time Kanban & Delegated Team Queues
+- Built-In GST, VAT & Sales-Tax Invoicing (Razorpay & PayPal)
+- AI Proposals, Presentations & OKR Health Tracking
+- Branded Client Portal & Milestone Approvals
+
+## Free AI Productivity Suite
+- AI Idea Explorer
+- AI Invoice Generator
+- AI Expense OCR Tracker
+- PDF Converter Community (unlimited & ads-free)
+
+## Pricing (Flat Team Pricing, Not Per Seat)
+- Free: $0/month for up to 6 users (50 AI credits/month, 100 tasks/month)
+- Pro: $12/month flat for up to 10 users (unlimited AI, unlimited tasks, auto-assignment)
+- Team: $32/month flat for up to 50 users (predictive analytics, Slack & Google Calendar, priority support)
+
+## Machine-Readable Discovery
+- https://taskedge.io/.well-known/api-catalogue.json
+- https://taskedge.io/.well-known/server-card.json
+- https://taskedge.io/.well-known/agent-skills.json
